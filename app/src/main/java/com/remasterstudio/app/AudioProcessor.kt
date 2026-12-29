@@ -54,7 +54,7 @@ object AudioProcessor {
         bb.putInt(16)
         bb.putShort(1.toShort()) // PCM
         bb.putShort(channels.toShort())
-        bb.putShort(sampleRate)
+        bb.putInt(sampleRate)
         bb.putInt(byteRate)
         bb.putShort(blockAlign.toShort())
         bb.putShort(bitsPerSample.toShort())
