@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.RemasterStudio" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#38BDF8</item>
+        <item name="colorSecondary">#7C3AED</item>
+        <item name="android:statusBarColor">#0B0E14</item>
+        <item name="android:navigationBarColor">#0B0E14</item>
+        <item name="android:windowBackground">#0B0E14</item>
+    </style>
+</resources>
