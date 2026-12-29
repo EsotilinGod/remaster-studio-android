@@ -52,7 +52,7 @@ object AudioProcessor {
         bb.put("WAVE".toByteArray())
         bb.put("fmt ".toByteArray())
         bb.putInt(16)
-        bb.putShort(1) // PCM
+        bb.putShort(1.toShort()) // PCM
         bb.putShort(channels.toShort())
         bb.putShort(sampleRate)
         bb.putInt(byteRate)
